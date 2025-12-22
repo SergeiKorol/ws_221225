@@ -1,6 +1,7 @@
 import requests
 
-def test_edit():
+def test_edit(): #описание
+    """ описание """
     body = {"title":"generated","completed":False}
     response = requests.post("https://todo-app-sky.herokuapp.com/", json=body)
     id = response.json()["id"]
